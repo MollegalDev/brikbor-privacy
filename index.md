@@ -1,0 +1,407 @@
+# Brikbor Privacy Policy
+
+**Last updated: December 12, 2026**
+
+Brikbor (com.brikbor.games) is an Android application developed by Mollegal (Mollegal_Dev01) that offers a collection of offline mini games, including single-player and local multiplayer games, with a construction and industrial-inspired theme.
+
+This Privacy Policy explains what information Brikbor processes, how it is used, and how users can manage their privacy.
+
+## 1. Local application data
+
+Brikbor stores certain information locally on your device, including:
+
+- Game scores and personal records.
+- Game progress and statistics.
+- Language preferences.
+- Sound settings.
+- Screen orientation preferences.
+- Other application and game settings.
+- Information required to validate a previously purchased ad-free entitlement.
+
+Brikbor does not require users to create an account. Mollegal does not operate a backend server to store this information.
+
+Depending on your Android backup and device transfer settings, some local application data may be included in system backups.
+
+## 2. Offline functionality
+
+Brikbor's core gameplay is available without an internet connection.
+
+An internet connection may be required for:
+
+- Loading and displaying advertisements.
+- Obtaining advertising rewards.
+- Managing advertising consent.
+- Purchasing the permanent ad-free upgrade.
+- Restoring and checking purchases through Google Play.
+- Accessing external privacy information.
+
+Users can continue playing the mini games without an internet connection.
+
+## 3. Advertising
+
+Brikbor uses Google AdMob and the Google Mobile Ads SDK to display interstitial and optional rewarded advertisements.
+
+Google's advertising services may collect, process or share information including:
+
+- IP addresses.
+- Approximate location inferred from IP addresses.
+- Device, application or advertising identifiers, where available and permitted.
+- Interactions with advertisements and the application.
+- Diagnostic and performance information.
+
+This information may be used for advertising, advertising measurement, analytics, fraud prevention, security and service improvement.
+
+Brikbor does not require access to precise GPS location for its gameplay or advertising features.
+
+Google and applicable advertising partners may process information in accordance with their own privacy policies and the user's privacy choices.
+
+For further information:
+
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+- [Google advertising technologies](https://policies.google.com/technologies/ads)
+
+## 4. Advertising consent and privacy choices
+
+Brikbor uses Google's User Messaging Platform (UMP) to manage advertising consent and privacy choices where applicable.
+
+Depending on the user's location and applicable regulations, users may be presented with options to:
+
+- Consent to advertising-related data processing.
+- Refuse consent.
+- Manage individual privacy preferences.
+- Review or withdraw previously granted consent.
+- Exercise applicable advertising privacy rights.
+
+When applicable, users can access advertising privacy options through the application's settings.
+
+Advertising requests are subject to the applicable consent and privacy requirements.
+
+Refusing or withdrawing consent does not prevent access to the core mini games.
+
+## 5. Rewarded advertisements
+
+Certain mini games offer optional rewards in exchange for viewing advertisements.
+
+These rewards may include additional hints, retries or other in-game assistance.
+
+For users of the free version, rewards are granted only when the advertising service confirms that the relevant reward has been earned.
+
+If an advertisement cannot be displayed or its reward is not earned, the corresponding benefit is not granted.
+
+Users who have purchased and activated the permanent ad-free upgrade can obtain eligible rewards directly, subject to the same in-game limits.
+
+## 6. In-app purchases
+
+Brikbor offers a one-time, non-consumable purchase that removes advertisements and allows eligible advertising rewards to be obtained without watching advertisements.
+
+Purchases are processed through Google Play Billing.
+
+Mollegal does not directly collect or store credit card numbers, bank account details or other payment credentials.
+
+Google Play processes payment information according to its own terms and privacy practices.
+
+Brikbor may receive and process purchase-related information, including:
+
+- Product identifiers.
+- Purchase status.
+- Purchase tokens and signed purchase records.
+- Purchase confirmation information.
+
+This information is used to validate purchases, activate the ad-free entitlement, prevent duplicate processing and restore previously purchased entitlements.
+
+Evidence of a validated purchase may be stored in private application storage on the device so that the ad-free entitlement remains available offline.
+
+Brikbor periodically checks purchase ownership through Google Play when available. Refunded or revoked purchases may result in the removal of the corresponding entitlement.
+
+Users can restore eligible purchases using the relevant Google Play account.
+
+## 7. Legal bases for processing
+
+Where applicable under data protection legislation, personal data is processed on the following legal bases:
+
+- Consent, for advertising-related processing where consent is required.
+- Performance of a contract, for processing necessary to provide purchased features and restore purchases.
+- Legitimate interests, where permitted, for application functionality, security, fraud prevention and responding to support requests.
+- Compliance with applicable legal obligations.
+
+Users may withdraw consent where processing is based on consent, without affecting the lawfulness of processing carried out before withdrawal.
+
+## 8. Data sharing and international transfers
+
+Mollegal does not operate a service for selling users' personal data.
+
+Google and applicable advertising partners may receive and process information necessary to provide advertising, consent management, payment processing, purchase verification and related services.
+
+These services may involve processing information outside the user's country of residence, including outside the European Economic Area.
+
+Information about Google's international data transfers and applicable safeguards is available in its [Privacy Policy](https://policies.google.com/privacy).
+
+## 9. Data retention and deletion
+
+Local game records, settings and purchase verification information are retained on the device as necessary to provide the corresponding application features.
+
+Users can remove local application data by clearing Brikbor's storage through Android settings or uninstalling the application.
+
+Some information may remain in system backups according to the user's backup settings.
+
+Deleting application data does not cancel a purchase registered with Google Play. Eligible purchases may be restored after reinstalling the application.
+
+Information processed independently by Google and other service providers is subject to their own retention and deletion policies.
+
+Support communications are retained only for as long as reasonably necessary to respond to the request and comply with applicable obligations.
+
+## 10. Data security
+
+Brikbor is designed to minimize unnecessary access to personal information.
+
+Purchase verification information is stored using Android's private application storage mechanisms.
+
+External communications are handled through the relevant Google services and their security mechanisms.
+
+Although reasonable measures are taken to protect information, no electronic storage or transmission method can be guaranteed to be completely secure.
+
+## 11. Privacy rights
+
+Depending on applicable legislation, users may have the right to:
+
+- Access their personal data.
+- Correct inaccurate information.
+- Request deletion of personal data.
+- Restrict or object to certain processing.
+- Request data portability.
+- Withdraw consent.
+- Exercise applicable rights concerning advertising and data sharing.
+
+Users can contact the developer to exercise their applicable rights.
+
+Users may also lodge a complaint with their competent data protection authority. In Spain, this is the [Spanish Data Protection Agency (AEPD)](https://www.aepd.es/).
+
+For information processed independently by Google, users may also use Google's available privacy controls and request mechanisms.
+
+## 12. Children's privacy
+
+Brikbor does not require the creation of user accounts or the submission of personal information to access its core gameplay.
+
+If a parent or legal guardian believes that a child's personal information has been improperly processed through Brikbor, they may contact the developer.
+
+## 13. Changes to this Privacy Policy
+
+This Privacy Policy may be updated when Brikbor's features, data processing practices, third-party services or legal requirements change.
+
+Updated versions will be published on this page with a revised last updated date.
+
+## 14. Contact
+
+Developer and data controller: Akhmat Gadzhiev (Mollegal / Mollegal_Dev01)
+
+Country: Spain
+
+Contact email: [MollegalDev@outlook.com](mailto\:MollegalDev@outlook.com)
+
+For questions concerning this Privacy Policy, privacy practices or the exercise of data protection rights, please contact the developer using the email address above.
+
+---
+
+# Política de privacidad de Brikbor
+
+**Última actualización: 12 de diciembre de 2026**
+
+Brikbor (com.brikbor.games) es una aplicación para Android desarrollada por Mollegal (Mollegal_Dev01) que ofrece una colección de minijuegos sin conexión, incluyendo juegos individuales y multijugador local, con una estética inspirada en la construcción y el mundo industrial.
+
+Esta Política de privacidad explica qué información trata Brikbor, cómo se utiliza y cómo pueden los usuarios gestionar su privacidad.
+
+## 1. Datos almacenados localmente
+
+Brikbor almacena determinada información localmente en el dispositivo, incluyendo:
+
+- Puntuaciones y récords personales.
+- Progreso y estadísticas de los juegos.
+- Preferencias de idioma.
+- Ajustes de sonido.
+- Preferencias de orientación de pantalla.
+- Otros ajustes de la aplicación y los minijuegos.
+- Información necesaria para validar una compra previa de eliminación de publicidad.
+
+Brikbor no requiere que los usuarios creen una cuenta. Mollegal no opera un servidor backend para almacenar esta información.
+
+Dependiendo de la configuración de copias de seguridad y transferencia de dispositivos de Android, algunos datos locales pueden incluirse en las copias de seguridad del sistema.
+
+## 2. Funcionamiento sin conexión
+
+Las funciones principales de juego de Brikbor están disponibles sin conexión a Internet.
+
+Puede ser necesaria una conexión a Internet para:
+
+- Cargar y mostrar anuncios.
+- Obtener recompensas publicitarias.
+- Gestionar el consentimiento publicitario.
+- Comprar la eliminación permanente de publicidad.
+- Restaurar y comprobar compras mediante Google Play.
+- Acceder a información externa sobre privacidad.
+
+Los usuarios pueden seguir disfrutando de los minijuegos sin conexión a Internet.
+
+## 3. Publicidad
+
+Brikbor utiliza Google AdMob y el SDK de Google Mobile Ads para mostrar anuncios intersticiales y anuncios recompensados opcionales.
+
+Los servicios publicitarios de Google pueden recopilar, tratar o compartir información que incluye:
+
+- Direcciones IP.
+- Ubicación aproximada estimada a partir de la dirección IP.
+- Identificadores del dispositivo, de la aplicación o publicitarios, cuando estén disponibles y permitidos.
+- Interacciones con los anuncios y la aplicación.
+- Información de diagnóstico y rendimiento.
+
+Esta información puede utilizarse para publicidad, medición publicitaria, análisis, prevención del fraude, seguridad y mejora de los servicios.
+
+Brikbor no necesita acceder a la ubicación GPS precisa para sus funciones de juego o publicidad.
+
+Google y los socios publicitarios correspondientes pueden tratar información de acuerdo con sus propias políticas de privacidad y las opciones de privacidad del usuario.
+
+Más información:
+
+- [Política de privacidad de Google](https://policies.google.com/privacy?hl=es)
+- [Cómo utiliza Google la información de sitios web o aplicaciones que usan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es)
+- [Tecnologías publicitarias de Google](https://policies.google.com/technologies/ads?hl=es)
+
+## 4. Consentimiento publicitario y opciones de privacidad
+
+Brikbor utiliza Google User Messaging Platform (UMP) para gestionar el consentimiento publicitario y las opciones de privacidad cuando corresponde.
+
+Dependiendo de la ubicación del usuario y de la normativa aplicable, pueden mostrarse opciones para:
+
+- Consentir el tratamiento de datos relacionado con la publicidad.
+- Rechazar el consentimiento.
+- Gestionar preferencias individuales de privacidad.
+- Revisar o retirar un consentimiento concedido anteriormente.
+- Ejercer los derechos de privacidad publicitaria aplicables.
+
+Cuando corresponda, los usuarios pueden acceder a las opciones de privacidad publicitaria desde los ajustes de la aplicación.
+
+Las solicitudes de publicidad están sujetas a los requisitos de consentimiento y privacidad aplicables.
+
+Rechazar o retirar el consentimiento no impide acceder a las funciones principales de los minijuegos.
+
+## 5. Anuncios recompensados
+
+Algunos minijuegos ofrecen recompensas opcionales a cambio de visualizar anuncios.
+
+Estas recompensas pueden incluir pistas adicionales, reintentos u otras ayudas dentro del juego.
+
+Para los usuarios de la versión gratuita, las recompensas únicamente se conceden cuando el servicio publicitario confirma que se ha obtenido la recompensa correspondiente.
+
+Si no puede mostrarse un anuncio o no se obtiene su recompensa, no se concede el beneficio correspondiente.
+
+Los usuarios que hayan adquirido y activado la eliminación permanente de publicidad pueden obtener directamente las recompensas disponibles, respetando los mismos límites de cada juego.
+
+## 6. Compras dentro de la aplicación
+
+Brikbor ofrece una compra única no consumible que elimina la publicidad y permite obtener las recompensas publicitarias disponibles sin visualizar anuncios.
+
+Las compras se procesan mediante Google Play Billing.
+
+Mollegal no recopila ni almacena directamente números de tarjetas de crédito, datos bancarios ni otras credenciales de pago.
+
+Google Play trata la información de pago de acuerdo con sus propias condiciones y prácticas de privacidad.
+
+Brikbor puede recibir y tratar información relacionada con las compras, incluyendo:
+
+- Identificadores de productos.
+- Estado de las compras.
+- Tokens de compra y registros firmados de compra.
+- Información de confirmación de las compras.
+
+Esta información se utiliza para validar las compras, activar el derecho de eliminación de publicidad, evitar procesamientos duplicados y restaurar derechos adquiridos anteriormente.
+
+La evidencia de una compra validada puede almacenarse en el almacenamiento privado de la aplicación para mantener disponible sin conexión el derecho de eliminación de publicidad.
+
+Brikbor comprueba periódicamente la titularidad de las compras mediante Google Play cuando está disponible. Las compras reembolsadas o revocadas pueden dar lugar a la retirada del derecho correspondiente.
+
+Los usuarios pueden restaurar las compras elegibles utilizando la cuenta de Google Play correspondiente.
+
+## 7. Bases jurídicas del tratamiento
+
+Cuando resulte aplicable la legislación de protección de datos, los datos personales se tratan sobre las siguientes bases jurídicas:
+
+- Consentimiento, para el tratamiento relacionado con la publicidad cuando sea necesario.
+- Ejecución de un contrato, para el tratamiento necesario para proporcionar las funciones adquiridas y restaurar compras.
+- Interés legítimo, cuando esté permitido, para el funcionamiento de la aplicación, la seguridad, la prevención del fraude y la atención de solicitudes de soporte.
+- Cumplimiento de las obligaciones legales aplicables.
+
+Los usuarios pueden retirar su consentimiento cuando el tratamiento se base en este, sin afectar a la licitud del tratamiento realizado antes de su retirada.
+
+## 8. Compartición de datos y transferencias internacionales
+
+Mollegal no opera un servicio de venta de datos personales de los usuarios.
+
+Google y los socios publicitarios correspondientes pueden recibir y tratar información necesaria para proporcionar servicios de publicidad, gestión del consentimiento, procesamiento de pagos, validación de compras y servicios relacionados.
+
+Estos servicios pueden implicar el tratamiento de información fuera del país de residencia del usuario, incluyendo países situados fuera del Espacio Económico Europeo.
+
+La información sobre las transferencias internacionales de Google y las garantías aplicables está disponible en su [Política de privacidad](https://policies.google.com/privacy?hl=es).
+
+## 9. Conservación y eliminación de datos
+
+Los récords, ajustes e información de validación de compras se conservan localmente en el dispositivo durante el tiempo necesario para proporcionar las funciones correspondientes de la aplicación.
+
+Los usuarios pueden eliminar los datos locales borrando el almacenamiento de Brikbor desde los ajustes de Android o desinstalando la aplicación.
+
+Algunos datos pueden permanecer en las copias de seguridad del sistema según la configuración del usuario.
+
+Eliminar los datos de la aplicación no cancela una compra registrada en Google Play. Las compras elegibles pueden restaurarse después de reinstalar la aplicación.
+
+La información tratada independientemente por Google y otros proveedores está sujeta a sus propias políticas de conservación y eliminación.
+
+Las comunicaciones de soporte se conservan únicamente durante el tiempo razonablemente necesario para atender la solicitud y cumplir las obligaciones aplicables.
+
+## 10. Seguridad de los datos
+
+Brikbor está diseñada para minimizar el acceso innecesario a información personal.
+
+La información de validación de compras se almacena mediante los mecanismos de almacenamiento privado de aplicaciones de Android.
+
+Las comunicaciones externas se gestionan mediante los servicios correspondientes de Google y sus mecanismos de seguridad.
+
+Aunque se adoptan medidas razonables para proteger la información, ningún método de almacenamiento o transmisión electrónica puede garantizar una seguridad absoluta.
+
+## 11. Derechos de privacidad
+
+Dependiendo de la legislación aplicable, los usuarios pueden tener derecho a:
+
+- Acceder a sus datos personales.
+- Rectificar información inexacta.
+- Solicitar la eliminación de sus datos personales.
+- Limitar u oponerse a determinados tratamientos.
+- Solicitar la portabilidad de sus datos.
+- Retirar el consentimiento.
+- Ejercer los derechos aplicables relacionados con la publicidad y la compartición de datos.
+
+Los usuarios pueden contactar con el desarrollador para ejercer los derechos que les correspondan.
+
+También pueden presentar una reclamación ante la autoridad de protección de datos competente. En España, esta autoridad es la [Agencia Española de Protección de Datos (AEPD)](https://www.aepd.es/).
+
+Para la información tratada independientemente por Google, los usuarios también pueden utilizar los controles de privacidad y mecanismos de solicitud disponibles en sus servicios.
+
+## 12. Privacidad de menores
+
+Brikbor no requiere la creación de cuentas de usuario ni el envío de información personal para acceder a las funciones principales de juego.
+
+Si un padre, madre o tutor legal considera que se ha tratado indebidamente información personal de un menor a través de Brikbor, puede contactar con el desarrollador.
+
+## 13. Cambios en esta Política de privacidad
+
+Esta Política de privacidad podrá actualizarse cuando cambien las funciones de Brikbor, sus prácticas de tratamiento de datos, los servicios de terceros utilizados o los requisitos legales.
+
+Las versiones actualizadas se publicarán en esta misma página indicando una nueva fecha de última actualización.
+
+## 14. Contacto
+
+Desarrollador y responsable del tratamiento: Akhmat Gadzhiev (Mollegal / Mollegal_Dev01)
+
+País: España
+
+Correo electrónico de contacto: [MollegalDev@outlook.com](mailto\:MollegalDev@outlook.com)
+
+Para cualquier consulta relacionada con esta Política de privacidad, las prácticas de privacidad o el ejercicio de derechos de protección de datos, puedes contactar con el desarrollador mediante el correo electrónico indicado.
