@@ -1,6 +1,6 @@
 # Brikbor Privacy Policy
 
-**Last updated: December 12, 2026**
+**Last updated: December 15, 2026**
 
 Brikbor (com.brikbor.games) is an Android application developed by Mollegal (Mollegal_Dev01) that offers a collection of offline mini games, including single-player and local multiplayer games, with a construction and industrial-inspired theme.
 
@@ -17,6 +17,9 @@ Brikbor stores certain information locally on your device, including:
 - Screen orientation preferences.
 - Other application and game settings.
 - Information required to validate a previously purchased ad-free entitlement.
+- Cosmetic items unlocked through rewarded advertisements.
+- Selected cosmetic items, game themes and visual customization preferences.
+- Light and dark mode preferences.
 
 Brikbor does not require users to create an account. Mollegal does not operate a backend server to store this information.
 
@@ -36,6 +39,8 @@ An internet connection may be required for:
 - Accessing external privacy information.
 
 Users can continue playing the mini games without an internet connection.
+
+Previously unlocked cosmetic items and saved customization preferences remain available offline. Users with a locally verified ad-free entitlement can also access the cosmetic items available in Brikbor Shop without an internet connection.
 
 ## 3. Advertising
 
@@ -79,17 +84,23 @@ Advertising requests are subject to the applicable consent and privacy requireme
 
 Refusing or withdrawing consent does not prevent access to the core mini games.
 
-## 5. Rewarded advertisements
+## 5. Rewarded advertisements and Brikbor Shop
 
-Certain mini games offer optional rewards in exchange for viewing advertisements.
+Brikbor offers optional rewards in exchange for viewing rewarded advertisements.
 
-These rewards may include additional hints, retries or other in-game assistance.
+These rewards may include additional hints, retries, second chances, other in-game assistance and permanent cosmetic unlocks through Brikbor Shop.
+
+Cosmetic items may include national flag designs, shields, paddles, playing cards, backgrounds, game themes and other visual customizations.
+
+Each locked cosmetic item can be unlocked by completing one rewarded advertisement. Cosmetic customizations do not provide gameplay advantages.
 
 For users of the free version, rewards are granted only when the advertising service confirms that the relevant reward has been earned.
 
 If an advertisement cannot be displayed or its reward is not earned, the corresponding benefit is not granted.
 
-Users who have purchased and activated the permanent ad-free upgrade can obtain eligible rewards directly, subject to the same in-game limits.
+Viewing rewarded advertisements is voluntary and is not required to access the core mini games.
+
+Users with a verified permanent ad-free entitlement can obtain eligible in-game rewards directly, subject to the same in-game limits, and access all cosmetic items available in Brikbor Shop without watching advertisements.
 
 ## 6. In-app purchases
 
@@ -115,6 +126,10 @@ Evidence of a validated purchase may be stored in private application storage on
 Brikbor periodically checks purchase ownership through Google Play when available. Refunded or revoked purchases may result in the removal of the corresponding entitlement.
 
 Users can restore eligible purchases using the relevant Google Play account.
+
+The permanent ad-free upgrade also provides automatic access to all current and future cosmetic items made available through Brikbor Shop.
+
+If Google Play confirms that the purchase has been refunded or revoked, access to cosmetic items provided exclusively through the purchased entitlement may be removed. Cosmetic items previously earned through rewarded advertisements remain unlocked, provided their local records are retained.
 
 ## 7. Legal bases for processing
 
@@ -146,6 +161,10 @@ Users can remove local application data by clearing Brikbor's storage through An
 Some information may remain in system backups according to the user's backup settings.
 
 Deleting application data does not cancel a purchase registered with Google Play. Eligible purchases may be restored after reinstalling the application.
+
+Cosmetic unlocks and customization preferences are stored locally on the device. Clearing application data, uninstalling Brikbor or changing devices may result in the loss of cosmetic items earned through advertisements and saved customization preferences, unless the relevant data is restored through Android backup or device transfer mechanisms.
+
+Restoring a valid permanent ad-free purchase restores access to the cosmetic items available through that entitlement, but does not necessarily restore previously saved customization preferences.
 
 Information processed independently by Google and other service providers is subject to their own retention and deletion policies.
 
@@ -205,7 +224,7 @@ For questions concerning this Privacy Policy, privacy practices or the exercise 
 
 # Política de privacidad de Brikbor
 
-**Última actualización: 12 de diciembre de 2026**
+**Última actualización: 15 de diciembre de 2026**
 
 Brikbor (com.brikbor.games) es una aplicación para Android desarrollada por Mollegal (Mollegal_Dev01) que ofrece una colección de minijuegos sin conexión, incluyendo juegos individuales y multijugador local, con una estética inspirada en la construcción y el mundo industrial.
 
@@ -222,6 +241,9 @@ Brikbor almacena determinada información localmente en el dispositivo, incluyen
 - Preferencias de orientación de pantalla.
 - Otros ajustes de la aplicación y los minijuegos.
 - Información necesaria para validar una compra previa de eliminación de publicidad.
+- Artículos cosméticos desbloqueados mediante anuncios recompensados.
+- Artículos cosméticos seleccionados, ambientaciones de los juegos y preferencias de personalización visual.
+- Preferencias de modo claro y oscuro.
 
 Brikbor no requiere que los usuarios creen una cuenta. Mollegal no opera un servidor backend para almacenar esta información.
 
@@ -241,6 +263,8 @@ Puede ser necesaria una conexión a Internet para:
 - Acceder a información externa sobre privacidad.
 
 Los usuarios pueden seguir disfrutando de los minijuegos sin conexión a Internet.
+
+Los artículos cosméticos previamente desbloqueados y las preferencias de personalización guardadas permanecen disponibles sin conexión. Los usuarios cuyo derecho de eliminación de publicidad se haya validado localmente también pueden acceder a los artículos cosméticos disponibles en Brikbor Shop sin conexión a Internet.
 
 ## 3. Publicidad
 
@@ -284,17 +308,23 @@ Las solicitudes de publicidad están sujetas a los requisitos de consentimiento 
 
 Rechazar o retirar el consentimiento no impide acceder a las funciones principales de los minijuegos.
 
-## 5. Anuncios recompensados
+## 5. Anuncios recompensados y Brikbor Shop
 
-Algunos minijuegos ofrecen recompensas opcionales a cambio de visualizar anuncios.
+Brikbor ofrece recompensas opcionales a cambio de visualizar anuncios recompensados.
 
-Estas recompensas pueden incluir pistas adicionales, reintentos u otras ayudas dentro del juego.
+Estas recompensas pueden incluir pistas adicionales, reintentos, segundas oportunidades, otras ayudas dentro del juego y desbloqueos cosméticos permanentes mediante Brikbor Shop.
+
+Los artículos cosméticos pueden incluir diseños de banderas nacionales, escudos, paletas, cartas, fondos, ambientaciones de los juegos y otras personalizaciones visuales.
+
+Cada artículo cosmético bloqueado puede desbloquearse completando un anuncio recompensado. Las personalizaciones cosméticas no proporcionan ventajas en la jugabilidad.
 
 Para los usuarios de la versión gratuita, las recompensas únicamente se conceden cuando el servicio publicitario confirma que se ha obtenido la recompensa correspondiente.
 
 Si no puede mostrarse un anuncio o no se obtiene su recompensa, no se concede el beneficio correspondiente.
 
-Los usuarios que hayan adquirido y activado la eliminación permanente de publicidad pueden obtener directamente las recompensas disponibles, respetando los mismos límites de cada juego.
+La visualización de anuncios recompensados es voluntaria y no es necesaria para acceder a las funciones principales de los minijuegos.
+
+Los usuarios cuyo derecho de eliminación permanente de publicidad haya sido validado pueden obtener directamente las recompensas disponibles, respetando los mismos límites de cada juego, y acceder a todos los artículos cosméticos disponibles en Brikbor Shop sin visualizar anuncios.
 
 ## 6. Compras dentro de la aplicación
 
@@ -320,6 +350,10 @@ La evidencia de una compra validada puede almacenarse en el almacenamiento priva
 Brikbor comprueba periódicamente la titularidad de las compras mediante Google Play cuando está disponible. Las compras reembolsadas o revocadas pueden dar lugar a la retirada del derecho correspondiente.
 
 Los usuarios pueden restaurar las compras elegibles utilizando la cuenta de Google Play correspondiente.
+
+La compra permanente de eliminación de publicidad también proporciona acceso automático a todos los artículos cosméticos actuales y futuros que se incorporen a Brikbor Shop.
+
+Si Google Play confirma que la compra ha sido reembolsada o revocada, podrá retirarse el acceso a los artículos cosméticos disponibles exclusivamente mediante el derecho adquirido. Los artículos cosméticos obtenidos previamente mediante anuncios recompensados permanecerán desbloqueados, siempre que se conserven sus registros locales.
 
 ## 7. Bases jurídicas del tratamiento
 
@@ -351,6 +385,10 @@ Los usuarios pueden eliminar los datos locales borrando el almacenamiento de Bri
 Algunos datos pueden permanecer en las copias de seguridad del sistema según la configuración del usuario.
 
 Eliminar los datos de la aplicación no cancela una compra registrada en Google Play. Las compras elegibles pueden restaurarse después de reinstalar la aplicación.
+
+Los desbloqueos cosméticos y las preferencias de personalización se almacenan localmente en el dispositivo. Borrar los datos de la aplicación, desinstalar Brikbor o cambiar de dispositivo puede provocar la pérdida de los artículos cosméticos obtenidos mediante anuncios y de las preferencias de personalización guardadas, salvo que los datos correspondientes se restauren mediante los mecanismos de copia de seguridad o transferencia de dispositivos de Android.
+
+Restaurar una compra válida de eliminación permanente de publicidad recupera el acceso a los artículos cosméticos disponibles mediante dicho derecho, pero no garantiza la recuperación de las preferencias de personalización guardadas anteriormente.
 
 La información tratada independientemente por Google y otros proveedores está sujeta a sus propias políticas de conservación y eliminación.
 
