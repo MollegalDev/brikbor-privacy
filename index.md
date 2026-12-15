@@ -20,10 +20,11 @@ Brikbor stores certain information locally on your device, including:
 - Cosmetic items unlocked through rewarded advertisements.
 - Selected cosmetic items, game themes and visual customization preferences.
 - Light and dark mode preferences.
+- A local setting indicating whether advertising may be enabled.
 
 Brikbor does not require users to create an account. Mollegal does not operate a backend server to store this information.
 
-Depending on your Android backup and device transfer settings, some local application data may be included in system backups.
+Brikbor disables Android automatic app backups in its current configuration. Local data should not be assumed to be recoverable after uninstalling the app or changing devices. Device-to-device transfer behavior may vary depending on Android and the device manufacturer.
 
 ## 2. Offline functionality
 
@@ -44,7 +45,9 @@ Previously unlocked cosmetic items and saved customization preferences remain av
 
 ## 3. Advertising
 
-Brikbor uses Google AdMob and the Google Mobile Ads SDK to display interstitial and optional rewarded advertisements.
+Brikbor uses Google AdMob and the Google Mobile Ads SDK (Next-Gen) to display interstitial and optional rewarded advertisements only when the local age check permits advertising, subject to applicable privacy requirements. Brikbor requests non-personalized advertisements. Non-personalized advertising does not necessarily mean that no data is processed or that no consent is required.
+
+Starting with version 1.0 (version code 3), if the age question is skipped, has not yet been answered or the result does not permit advertising, Brikbor does not activate Google AdMob or Google User Messaging Platform (UMP). Core gameplay remains free and available offline. See section 12 for details of the age check.
 
 Google's advertising services may collect, process or share information including:
 
@@ -52,7 +55,7 @@ Google's advertising services may collect, process or share information includin
 - Approximate location inferred from IP addresses.
 - Device, application or advertising identifiers, where available and permitted.
 - Interactions with advertisements and the application.
-- Diagnostic and performance information.
+- Diagnostic and performance information, including crash data.
 
 This information may be used for advertising, advertising measurement, analytics, fraud prevention, security and service improvement.
 
@@ -68,7 +71,7 @@ For further information:
 
 ## 4. Advertising consent and privacy choices
 
-Brikbor uses Google's User Messaging Platform (UMP) to manage advertising consent and privacy choices where applicable.
+For users whose local age check permits advertising, Brikbor may use Google's User Messaging Platform (UMP) to manage advertising consent and privacy choices where applicable.
 
 Depending on the user's location and applicable regulations, users may be presented with options to:
 
@@ -78,7 +81,7 @@ Depending on the user's location and applicable regulations, users may be presen
 - Review or withdraw previously granted consent.
 - Exercise applicable advertising privacy rights.
 
-When applicable, users can access advertising privacy options through the application's settings.
+When the service makes this control available, users can access advertising privacy options through Settings → Ad privacy.
 
 Advertising requests are subject to the applicable consent and privacy requirements.
 
@@ -86,27 +89,27 @@ Refusing or withdrawing consent does not prevent access to the core mini games.
 
 ## 5. Rewarded advertisements and Brikbor Shop
 
-Brikbor offers optional rewards in exchange for viewing rewarded advertisements.
+When advertising is permitted by the local age check and applicable privacy requirements, Brikbor offers optional rewards in exchange for viewing rewarded advertisements.
 
 These rewards may include additional hints, retries, second chances, other in-game assistance and permanent cosmetic unlocks through Brikbor Shop.
 
 Cosmetic items may include national flag designs, shields, paddles, playing cards, backgrounds, game themes and other visual customizations.
 
-Each locked cosmetic item can be unlocked by completing one rewarded advertisement. Cosmetic customizations do not provide gameplay advantages.
+Users eligible to receive rewarded advertisements can unlock each locked cosmetic item by completing one rewarded advertisement. Cosmetic customizations do not provide gameplay advantages.
 
-For users of the free version, rewards are granted only when the advertising service confirms that the relevant reward has been earned.
+For users without a verified permanent ad-free entitlement, advertising rewards are granted only when the advertising service confirms that the relevant reward has been earned.
 
 If an advertisement cannot be displayed or its reward is not earned, the corresponding benefit is not granted.
 
-Viewing rewarded advertisements is voluntary and is not required to access the core mini games.
+Viewing rewarded advertisements is voluntary and is not required to access the core mini games. Users who are not eligible for advertising, including users who skip the age question, are not offered rewarded advertisements. The age check itself does not unlock premium rewards or cosmetic items. Previously unlocked cosmetic items and saved preferences remain available while their local records are retained.
 
-Users with a verified permanent ad-free entitlement can obtain eligible in-game rewards directly, subject to the same in-game limits, and access all cosmetic items available in Brikbor Shop without watching advertisements.
+Users with a verified permanent ad-free entitlement can obtain eligible in-game rewards directly, subject to the same in-game limits, and access all cosmetic items available in Brikbor Shop without watching advertisements, regardless of the result of the age check.
 
 ## 6. In-app purchases
 
 Brikbor offers a one-time, non-consumable purchase that removes advertisements and allows eligible advertising rewards to be obtained without watching advertisements.
 
-Purchases are processed through Google Play Billing.
+Purchases, restorations and promotions that grant the permanent entitlement are handled through Google Play. Purchase verification and restoration use Google Play Billing. Brikbor does not send the date of birth or local advertising eligibility setting to Google Play Billing.
 
 Mollegal does not directly collect or store credit card numbers, bank account details or other payment credentials.
 
@@ -158,11 +161,11 @@ Local game records, settings and purchase verification information are retained 
 
 Users can remove local application data by clearing Brikbor's storage through Android settings or uninstalling the application.
 
-Some information may remain in system backups according to the user's backup settings.
+Clearing the app storage also removes the local advertising eligibility setting. Brikbor disables Android automatic app backups; local data should not be assumed to be recoverable.
 
 Deleting application data does not cancel a purchase registered with Google Play. Eligible purchases may be restored after reinstalling the application.
 
-Cosmetic unlocks and customization preferences are stored locally on the device. Clearing application data, uninstalling Brikbor or changing devices may result in the loss of cosmetic items earned through advertisements and saved customization preferences, unless the relevant data is restored through Android backup or device transfer mechanisms.
+Cosmetic unlocks and customization preferences are stored locally on the device. Clearing application data, uninstalling Brikbor or changing devices may result in the loss of cosmetic items earned through advertisements and saved customization preferences. Device-to-device transfer behavior may vary depending on Android and the device manufacturer.
 
 Restoring a valid permanent ad-free purchase restores access to the cosmetic items available through that entitlement, but does not necessarily restore previously saved customization preferences.
 
@@ -200,7 +203,11 @@ For information processed independently by Google, users may also use Google's a
 
 ## 12. Children's privacy
 
-Brikbor does not require the creation of user accounts or the submission of personal information to access its core gameplay.
+Brikbor is intended for teenagers aged 13 and over and adults. It does not require user accounts or the submission of personal information to access its core gameplay.
+
+Starting with version 1.0 (version code 3), when opening Brikbor on Android, users may be asked for their date of birth. Answering is optional. The date is checked exclusively on the device and is discarded after the check. Brikbor does not retain or transmit the date of birth; only the minimum local setting indicating whether advertising may be enabled is stored. This setting is not sent to external services.
+
+Users who do not meet the advertising age requirement, have not answered or choose to skip the question can continue playing all core mini games free of charge and offline, without activation of AdMob or UMP. This restriction on advertising does not prevent the use of an existing verified permanent entitlement, including one obtained through a promotion. Purchases remain subject to the applicable Google Play rules and any required parental authorization.
 
 If a parent or legal guardian believes that a child's personal information has been improperly processed through Brikbor, they may contact the developer.
 
@@ -216,7 +223,7 @@ Developer and data controller: Akhmat Gadzhiev (Mollegal / Mollegal_Dev01)
 
 Country: Spain
 
-Contact email: [MollegalDev@outlook.com](mailto\:MollegalDev@outlook.com)
+Contact email: [MollegalDev@outlook.com](mailto:MollegalDev@outlook.com)
 
 For questions concerning this Privacy Policy, privacy practices or the exercise of data protection rights, please contact the developer using the email address above.
 
@@ -244,10 +251,11 @@ Brikbor almacena determinada información localmente en el dispositivo, incluyen
 - Artículos cosméticos desbloqueados mediante anuncios recompensados.
 - Artículos cosméticos seleccionados, ambientaciones de los juegos y preferencias de personalización visual.
 - Preferencias de modo claro y oscuro.
+- Una preferencia local que indica si se puede habilitar la publicidad.
 
 Brikbor no requiere que los usuarios creen una cuenta. Mollegal no opera un servidor backend para almacenar esta información.
 
-Dependiendo de la configuración de copias de seguridad y transferencia de dispositivos de Android, algunos datos locales pueden incluirse en las copias de seguridad del sistema.
+Brikbor desactiva las copias de seguridad automáticas de aplicaciones de Android en su configuración actual. No debe darse por hecho que los datos locales podrán recuperarse tras desinstalar la aplicación o cambiar de dispositivo. El funcionamiento de la transferencia directa entre dispositivos puede variar según Android y el fabricante del dispositivo.
 
 ## 2. Funcionamiento sin conexión
 
@@ -268,7 +276,9 @@ Los artículos cosméticos previamente desbloqueados y las preferencias de perso
 
 ## 3. Publicidad
 
-Brikbor utiliza Google AdMob y el SDK de Google Mobile Ads para mostrar anuncios intersticiales y anuncios recompensados opcionales.
+Brikbor utiliza Google AdMob y el SDK de Google Mobile Ads (Next-Gen) para mostrar anuncios intersticiales y anuncios recompensados opcionales únicamente cuando la comprobación local de edad permite la publicidad y se cumplen los requisitos de privacidad aplicables. Brikbor solicita publicidad no personalizada. La publicidad no personalizada no implica necesariamente que no se traten datos o que no sea necesario el consentimiento.
+
+Desde la versión 1.0 (código de versión 3), si se omite la pregunta de edad, todavía no se ha respondido o el resultado no permite publicidad, Brikbor no activa Google AdMob ni Google User Messaging Platform (UMP). Las funciones principales de juego siguen siendo gratuitas y están disponibles sin conexión. Consulta el apartado 12 para conocer cómo funciona la comprobación de edad.
 
 Los servicios publicitarios de Google pueden recopilar, tratar o compartir información que incluye:
 
@@ -276,7 +286,7 @@ Los servicios publicitarios de Google pueden recopilar, tratar o compartir infor
 - Ubicación aproximada estimada a partir de la dirección IP.
 - Identificadores del dispositivo, de la aplicación o publicitarios, cuando estén disponibles y permitidos.
 - Interacciones con los anuncios y la aplicación.
-- Información de diagnóstico y rendimiento.
+- Información de diagnóstico y rendimiento, incluidos los datos de fallos.
 
 Esta información puede utilizarse para publicidad, medición publicitaria, análisis, prevención del fraude, seguridad y mejora de los servicios.
 
@@ -292,7 +302,7 @@ Más información:
 
 ## 4. Consentimiento publicitario y opciones de privacidad
 
-Brikbor utiliza Google User Messaging Platform (UMP) para gestionar el consentimiento publicitario y las opciones de privacidad cuando corresponde.
+Para los usuarios cuya comprobación local de edad permite la publicidad, Brikbor puede utilizar Google User Messaging Platform (UMP) para gestionar el consentimiento publicitario y las opciones de privacidad cuando corresponda.
 
 Dependiendo de la ubicación del usuario y de la normativa aplicable, pueden mostrarse opciones para:
 
@@ -302,7 +312,7 @@ Dependiendo de la ubicación del usuario y de la normativa aplicable, pueden mos
 - Revisar o retirar un consentimiento concedido anteriormente.
 - Ejercer los derechos de privacidad publicitaria aplicables.
 
-Cuando corresponda, los usuarios pueden acceder a las opciones de privacidad publicitaria desde los ajustes de la aplicación.
+Cuando el servicio habilite este control, los usuarios pueden acceder a las opciones de privacidad publicitaria desde Ajustes → Privacidad publicitaria.
 
 Las solicitudes de publicidad están sujetas a los requisitos de consentimiento y privacidad aplicables.
 
@@ -310,27 +320,27 @@ Rechazar o retirar el consentimiento no impide acceder a las funciones principal
 
 ## 5. Anuncios recompensados y Brikbor Shop
 
-Brikbor ofrece recompensas opcionales a cambio de visualizar anuncios recompensados.
+Cuando la comprobación local de edad y los requisitos de privacidad aplicables permiten la publicidad, Brikbor ofrece recompensas opcionales a cambio de visualizar anuncios recompensados.
 
 Estas recompensas pueden incluir pistas adicionales, reintentos, segundas oportunidades, otras ayudas dentro del juego y desbloqueos cosméticos permanentes mediante Brikbor Shop.
 
 Los artículos cosméticos pueden incluir diseños de banderas nacionales, escudos, paletas, cartas, fondos, ambientaciones de los juegos y otras personalizaciones visuales.
 
-Cada artículo cosmético bloqueado puede desbloquearse completando un anuncio recompensado. Las personalizaciones cosméticas no proporcionan ventajas en la jugabilidad.
+Los usuarios que pueden recibir anuncios recompensados pueden desbloquear cada artículo cosmético bloqueado completando un anuncio recompensado. Las personalizaciones cosméticas no proporcionan ventajas en la jugabilidad.
 
-Para los usuarios de la versión gratuita, las recompensas únicamente se conceden cuando el servicio publicitario confirma que se ha obtenido la recompensa correspondiente.
+Para los usuarios sin un derecho de eliminación permanente de publicidad validado, las recompensas publicitarias únicamente se conceden cuando el servicio publicitario confirma que se ha obtenido la recompensa correspondiente.
 
 Si no puede mostrarse un anuncio o no se obtiene su recompensa, no se concede el beneficio correspondiente.
 
-La visualización de anuncios recompensados es voluntaria y no es necesaria para acceder a las funciones principales de los minijuegos.
+La visualización de anuncios recompensados es voluntaria y no es necesaria para acceder a las funciones principales de los minijuegos. No se ofrecen anuncios recompensados a los usuarios que no pueden recibir publicidad, incluidos quienes omiten la pregunta de edad. La comprobación de edad no desbloquea por sí misma recompensas premium ni artículos cosméticos. Los artículos cosméticos previamente desbloqueados y las preferencias guardadas siguen disponibles mientras se conserven sus registros locales.
 
-Los usuarios cuyo derecho de eliminación permanente de publicidad haya sido validado pueden obtener directamente las recompensas disponibles, respetando los mismos límites de cada juego, y acceder a todos los artículos cosméticos disponibles en Brikbor Shop sin visualizar anuncios.
+Los usuarios cuyo derecho de eliminación permanente de publicidad haya sido validado pueden obtener directamente las recompensas disponibles, respetando los mismos límites de cada juego, y acceder a todos los artículos cosméticos disponibles en Brikbor Shop sin visualizar anuncios, independientemente del resultado de la comprobación de edad.
 
 ## 6. Compras dentro de la aplicación
 
 Brikbor ofrece una compra única no consumible que elimina la publicidad y permite obtener las recompensas publicitarias disponibles sin visualizar anuncios.
 
-Las compras se procesan mediante Google Play Billing.
+Las compras, las restauraciones y las promociones que conceden el derecho permanente se gestionan mediante Google Play. La validación y restauración de compras utilizan Google Play Billing. Brikbor no comunica la fecha de nacimiento ni la preferencia local de elegibilidad publicitaria a Google Play Billing.
 
 Mollegal no recopila ni almacena directamente números de tarjetas de crédito, datos bancarios ni otras credenciales de pago.
 
@@ -382,11 +392,11 @@ Los récords, ajustes e información de validación de compras se conservan loca
 
 Los usuarios pueden eliminar los datos locales borrando el almacenamiento de Brikbor desde los ajustes de Android o desinstalando la aplicación.
 
-Algunos datos pueden permanecer en las copias de seguridad del sistema según la configuración del usuario.
+Borrar el almacenamiento de la aplicación también elimina la preferencia local de elegibilidad publicitaria. Brikbor desactiva las copias de seguridad automáticas de aplicaciones de Android; no debe darse por hecho que los datos locales podrán recuperarse.
 
 Eliminar los datos de la aplicación no cancela una compra registrada en Google Play. Las compras elegibles pueden restaurarse después de reinstalar la aplicación.
 
-Los desbloqueos cosméticos y las preferencias de personalización se almacenan localmente en el dispositivo. Borrar los datos de la aplicación, desinstalar Brikbor o cambiar de dispositivo puede provocar la pérdida de los artículos cosméticos obtenidos mediante anuncios y de las preferencias de personalización guardadas, salvo que los datos correspondientes se restauren mediante los mecanismos de copia de seguridad o transferencia de dispositivos de Android.
+Los desbloqueos cosméticos y las preferencias de personalización se almacenan localmente en el dispositivo. Borrar los datos de la aplicación, desinstalar Brikbor o cambiar de dispositivo puede provocar la pérdida de los artículos cosméticos obtenidos mediante anuncios y de las preferencias de personalización guardadas. El funcionamiento de la transferencia directa entre dispositivos puede variar según Android y el fabricante del dispositivo.
 
 Restaurar una compra válida de eliminación permanente de publicidad recupera el acceso a los artículos cosméticos disponibles mediante dicho derecho, pero no garantiza la recuperación de las preferencias de personalización guardadas anteriormente.
 
@@ -424,7 +434,11 @@ Para la información tratada independientemente por Google, los usuarios tambié
 
 ## 12. Privacidad de menores
 
-Brikbor no requiere la creación de cuentas de usuario ni el envío de información personal para acceder a las funciones principales de juego.
+Brikbor está dirigida a adolescentes a partir de 13 años y a adultos. No requiere la creación de cuentas de usuario ni el envío de información personal para acceder a las funciones principales de juego.
+
+Desde la versión 1.0 (código de versión 3), al abrir Brikbor en Android puede aparecer una pregunta sobre la fecha de nacimiento. Responder es opcional. La fecha se comprueba exclusivamente en el dispositivo y se descarta después de la comprobación. Brikbor no conserva ni transmite la fecha de nacimiento; solo almacena la preferencia local mínima que indica si puede habilitarse la publicidad. Esta preferencia no se envía a servicios externos.
+
+Los usuarios que no cumplen el requisito de edad para recibir publicidad, todavía no han respondido o deciden omitir la pregunta pueden seguir disfrutando gratuitamente y sin conexión de todos los minijuegos principales, sin que se activen AdMob ni UMP. Esta restricción publicitaria no impide utilizar un derecho permanente ya validado, incluido el obtenido mediante una promoción. Las compras están sujetas a las normas aplicables de Google Play y a la autorización parental que corresponda.
 
 Si un padre, madre o tutor legal considera que se ha tratado indebidamente información personal de un menor a través de Brikbor, puede contactar con el desarrollador.
 
@@ -440,6 +454,6 @@ Desarrollador y responsable del tratamiento: Akhmat Gadzhiev (Mollegal / Mollega
 
 País: España
 
-Correo electrónico de contacto: [MollegalDev@outlook.com](mailto\:MollegalDev@outlook.com)
+Correo electrónico de contacto: [MollegalDev@outlook.com](mailto:MollegalDev@outlook.com)
 
 Para cualquier consulta relacionada con esta Política de privacidad, las prácticas de privacidad o el ejercicio de derechos de protección de datos, puedes contactar con el desarrollador mediante el correo electrónico indicado.
